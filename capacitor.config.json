@@ -1,0 +1,19 @@
+{
+  "appId": "com.zerox.ai",
+  "appName": "ZEROX AI",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  },
+  "backgroundColor": "#070d18",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "android": {
+    "backgroundColor": "#070d18",
+    "allowMixedContent": true
+  }
+}
